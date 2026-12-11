@@ -1,0 +1,11 @@
+{
+  "TaskName": "vignettes",
+  "SamplingFrequency": 7.8125,
+  "NIRSChannelCount": 40,
+  "NIRSSourceOptodeCount": 8,
+  "NIRSDetectorOptodeCount": 7,
+  "RecordingDuration": 1116.42,
+  "RecordingType": "continuous",
+  "Manufacturer": "NIRx",
+  "ManufacturersModelName": "NIRSport"
+}

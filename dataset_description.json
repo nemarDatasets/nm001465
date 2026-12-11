@@ -1,0 +1,35 @@
+{
+  "Name": "Replication Data for: Neural correlates of sexist-related criticism: Associations between perceptions of sexism and prefrontal activity",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-NC-4.0",
+  "Authors": [
+    "Neoh, Michelle Jin Yee",
+    "Teng, Jia Hui",
+    "Esposito, Gianluca"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.21979/n9/c3jrxs",
+    "https://doi.org/10.3390/brainsci13040529"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "69461bf88c",
+      "CodeURL": "https://github.com/nemarDatasets/nm000759/tree/main/code",
+      "Description": "Conversion of the public release to BIDS-NIRS"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://doi.org/10.21979/N9/C3JRXS",
+      "DOI": "10.21979/n9/c3jrxs",
+      "Version": "1"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.3390/brainsci13040529).",
+  "EthicsApprovals": [
+    "The study was approved by the Psychology Ethics Committee at the Nanyang Technological University (PSY-IRB-2020-007)."
+  ],
+  "Version": "1.0.0"
+}
