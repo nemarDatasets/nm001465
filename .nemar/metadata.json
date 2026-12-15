@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Replication Data for: Neural correlates of sexist-related criticism: Associations between perceptions of sexism and prefrontal activity",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of prefrontal cortex activity in adults reading vignettes that include gender-stereotype-based sexist comments. It supports investigation of how perceptions of criticism and sexism relate to neural processing of sexist-related criticism. Data from 66 participants, each with two sessions, were recorded with a NIRx NIRSport system and converted to BIDS-NIRS (SNIRF) from the public DR-NTU release.",
+  "methods_description": "Prefrontal fNIRS was recorded with a NIRx NIRSport system (760 and 850 nm, 7.8125 Hz, 8 sources, 7 detectors, 20 channels) while participants viewed vignettes (50 s each, followed by a 10 s fixation and a rating) across two sessions. Homer .nirs files were converted to SNIRF without filtering or resampling.",
+  "license": "CC-BY-NC-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Neoh, Michelle Jin Yee": {
       "orcid": "0000-0001-5960-1634",
@@ -20,6 +25,26 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "prefrontal cortex"
+    },
+    {
+      "term": "sexism"
+    },
+    {
+      "term": "gender stereotypes"
+    },
+    {
+      "term": "criticism"
+    },
+    {
+      "term": "social cognition"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.21979/n9/c3jrxs",
@@ -42,14 +67,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Replication Data for: Neural correlates of sexist-related criticism: Associations between perceptions of sexism and prefrontal activity",
-  "license": "CC-BY-NC-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
     "375 MB (132 files)"
   ],
@@ -59,28 +81,6 @@
     ".md",
     ".snirf",
     ".tsv"
-  ],
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of prefrontal cortex activity from adults who read vignettes containing gender-stereotype-based sexist comments. It was collected to examine the neural basis of experiencing sexist-related criticism and how perceptions of criticism and sexism relate to prefrontal activity. The data are a BIDS-NIRS (SNIRF) conversion of the public replication release, covering 66 participants with two sessions each.",
-  "methods_description": "fNIRS data were acquired with a NIRx NIRSport system (8 sources, 7 detectors, 20 channels, wavelengths 760 and 850 nm, 7.8125 Hz sampling) over the prefrontal cortex. Participants completed a vignette task in which each vignette lasted 50 s, followed by a 10 s fixation and a rating. Homer .nirs files were converted to SNIRF without filtering or resampling.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "prefrontal cortex"
-    },
-    {
-      "term": "sexism"
-    },
-    {
-      "term": "gender stereotypes"
-    },
-    {
-      "term": "criticism"
-    },
-    {
-      "term": "near-infrared spectroscopy"
-    }
   ],
   "source_hash": "857b57373d4051b1620b2a9d180d46e11b112258ddb30a03ee13695ce028ec0f"
 }
