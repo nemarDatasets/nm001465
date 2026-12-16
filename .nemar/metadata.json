@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Replication Data for: Neural correlates of sexist-related criticism: Associations between perceptions of sexism and prefrontal activity",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of prefrontal cortex activity in adults reading vignettes that include gender-stereotype-based sexist comments. It supports investigation of how perceptions of criticism and sexism relate to neural processing of sexist-related criticism. Data from 66 participants, each with two sessions, were recorded with a NIRx NIRSport system and converted to BIDS-NIRS (SNIRF) from the public DR-NTU release.",
-  "methods_description": "Prefrontal fNIRS was recorded with a NIRx NIRSport system (760 and 850 nm, 7.8125 Hz, 8 sources, 7 detectors, 20 channels) while participants viewed vignettes (50 s each, followed by a 10 s fixation and a rating) across two sessions. Homer .nirs files were converted to SNIRF without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of prefrontal cortex activity in adults who read vignettes containing gender-stereotype-based (sexist) comments. It was collected to examine how perceptions of criticism and sexism relate to neural responses to sexist-related criticism. The data are a BIDS-NIRS (SNIRF) conversion of a public replication data release, covering 66 participants with two sessions each.",
+  "methods_description": "Prefrontal fNIRS was recorded with a NIRx NIRSport system (760/850 nm, 7.8125 Hz, 8 sources, 7 detectors, 20 channels). Participants viewed gender-stereotype vignettes, each lasting 50 s and followed by a 10 s fixation and a rating. Original Homer .nirs files were converted to SNIRF 1.1 without filtering or resampling.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -42,7 +42,7 @@
       "term": "criticism"
     },
     {
-      "term": "social cognition"
+      "term": "near-infrared spectroscopy"
     }
   ],
   "related_identifiers": [
@@ -82,5 +82,5 @@
     ".snirf",
     ".tsv"
   ],
-  "source_hash": "857b57373d4051b1620b2a9d180d46e11b112258ddb30a03ee13695ce028ec0f"
+  "source_hash": "4905bb80fdd5395cbf00e426cab9af2b470f31f7c22df4f48e608d626a8e67e4"
 }
