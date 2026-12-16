@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Replication Data for: Neural correlates of sexist-related criticism: Associations between perceptions of sexism and prefrontal activity",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of prefrontal cortex activity in adults who read vignettes containing gender-stereotype-based (sexist) comments. It was collected to examine how perceptions of criticism and sexism relate to neural responses to sexist-related criticism. The data are a BIDS-NIRS (SNIRF) conversion of a public replication data release, covering 66 participants with two sessions each.",
-  "methods_description": "Prefrontal fNIRS was recorded with a NIRx NIRSport system (760/850 nm, 7.8125 Hz, 8 sources, 7 detectors, 20 channels). Participants viewed gender-stereotype vignettes, each lasting 50 s and followed by a 10 s fixation and a rating. Original Homer .nirs files were converted to SNIRF 1.1 without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of prefrontal cortex activity in adults reading gender-stereotype vignettes that include sexist comments. It supports investigation of how perceptions of criticism and sexism relate to neural processing of sexist-related criticism. The data come from 66 participants with two sessions each, recorded with a NIRx NIRSport system and converted to BIDS-NIRS (SNIRF).",
+  "methods_description": "Prefrontal fNIRS was recorded with a NIRx NIRSport system (8 sources, 7 detectors, 20 channels, 760/850 nm, 7.8125 Hz). Participants completed two sessions of vignettes, each lasting 50 s followed by a 10 s fixation and a rating. Original Homer .nirs files were converted to SNIRF 1.1 without filtering or resampling.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -42,7 +42,7 @@
       "term": "criticism"
     },
     {
-      "term": "near-infrared spectroscopy"
+      "term": "social neuroscience"
     }
   ],
   "related_identifiers": [
@@ -80,7 +80,8 @@
     ".json",
     ".md",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "4905bb80fdd5395cbf00e426cab9af2b470f31f7c22df4f48e608d626a8e67e4"
+  "source_hash": "40a8905b3c4ef5e8570c3e81f839661798cc1b2614a2d9f68e946066d5ec32fb"
 }
