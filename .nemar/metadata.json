@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Replication Data for: Neural correlates of sexist-related criticism: Associations between perceptions of sexism and prefrontal activity",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of prefrontal cortex activity in adults reading gender-stereotype vignettes that include sexist comments. It supports investigation of how perceptions of criticism and sexism relate to neural processing of sexist-related criticism. The data come from 66 participants with two sessions each, recorded with a NIRx NIRSport system and converted to BIDS-NIRS (SNIRF).",
-  "methods_description": "Prefrontal fNIRS was recorded with a NIRx NIRSport system (8 sources, 7 detectors, 20 channels, 760/850 nm, 7.8125 Hz). Participants completed two sessions of vignettes, each lasting 50 s followed by a 10 s fixation and a rating. Original Homer .nirs files were converted to SNIRF 1.1 without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of prefrontal cortex activity from adult participants who read vignettes in which gender-stereotype-based sexist comments were made. It was collected to examine the neural basis of sexist-related criticism and how perceptions of criticism and sexism relate to prefrontal activity. The recordings were made with a NIRx NIRSport system and are provided in BIDS-NIRS (SNIRF) format, converted from the public data release.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRSport system (760 and 850 nm, 7.8125 Hz, 8 sources, 7 detectors, 20 channels) over the prefrontal cortex. Each participant completed two sessions. In each session they viewed vignettes lasting 50 s, followed by a 10 s fixation and a rating. Raw intensity data were converted from Homer .nirs files to SNIRF without filtering or resampling.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -42,7 +42,7 @@
       "term": "criticism"
     },
     {
-      "term": "social neuroscience"
+      "term": "social cognition"
     }
   ],
   "related_identifiers": [
@@ -83,5 +83,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "40a8905b3c4ef5e8570c3e81f839661798cc1b2614a2d9f68e946066d5ec32fb"
+  "source_hash": "fb8261090debea5ccc8acba9d2d1c4ba39738b6aa07124e78233c26d0b371122"
 }
