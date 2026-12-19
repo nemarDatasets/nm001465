@@ -31,5 +31,6 @@
   "EthicsApprovals": [
     "The study was approved by the Psychology Ethics Committee at the Nanyang Technological University (PSY-IRB-2020-007)."
   ],
-  "Version": "1.0.2"
+  "Version": "1.0.2",
+  "DatasetDOI": "10.82901/nemar.nm001465"
 }
